@@ -1,6 +1,6 @@
 # Employee Attrition Overview — Power BI HR Analytics Dashboard
 
-https://github.com/user-attachments/assets/5cde060d-ea03-4879-b4d5-8cb6130fc58c
+https://github.com/user-attachments/assets/78429172-548b-4182-a6b3-816c3b90f449
 
 ## Project Overview
 An interactive Business Intelligence report built in Microsoft Power BI to analyze workforce retention and attrition drivers across **1,470 employee records**. Before designing the visuals, the dataset was audited in Power Query to verify 100% data validity, standardize currency formatting for `MonthlyIncome`, and ensure accurate percentage calculations across all KPIs and cross-filters.
